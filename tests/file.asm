@@ -16,6 +16,8 @@
 
 PTR   = $00
 PAGES = $02
+TEST_ABC = 1234
+TEST_123 = %100
 
     .org $0600
 

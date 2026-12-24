@@ -1,3 +1,4 @@
+#include <cstdio>
 #include <fstream>
 #include <iostream>
 #include <iterator>
@@ -25,7 +26,10 @@ int main(int argc, char *argv[]) {
     Lexer lexer(content);
     auto tokens = lexer.tokenize();
 
-    std::cout << content << std::endl;
+    // std::cout << content << std::endl;
+    for (auto &token: tokens) {
+        std::printf("token_id=%s, value=%s\n", tokenTypeToString(token.type), token.value.has_value() ? token.value->c_str() : "none");
+    }
 
     return EXIT_SUCCESS;
 }

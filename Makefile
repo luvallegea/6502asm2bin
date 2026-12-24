@@ -1,5 +1,5 @@
 CXX = g++
-CXXFLAGS = -std=c++17 -Wall -Wextra -MMD -MP
+CXXFLAGS = -std=c++17 -Wall -Wextra -g -O0 -pedantic -MMD -MP
 
 TARGET = build/6502asm2bin
 SOURCES = $(wildcard src/*.cpp)
